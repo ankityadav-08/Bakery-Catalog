@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-cream text-crust font-body antialiased transition-colors duration-300;
+}
+
+.dark body {
+  @apply bg-oven text-flour;
+}
+
+::selection {
+  background-color: #e8b84b;
+  color: #2c1b17;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background-color: rgba(193, 104, 47, 0.35);
+  border-radius: 999px;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background-color: rgba(232, 184, 75, 0.35);
+}
+
+@layer components {
+  .glass {
+    @apply bg-white/65 dark:bg-cocoa-700/50 backdrop-blur-md border border-white/40 dark:border-white/10;
+  }
+
+  .glass-strong {
+    @apply bg-white/85 dark:bg-cocoa-900/85 backdrop-blur-xl border border-white/50 dark:border-white/10;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-caramel px-6 py-3
+      text-sm font-semibold tracking-wide text-cream shadow-soft transition-all duration-300
+      hover:bg-caramel-dark hover:shadow-goldGlow active:scale-[0.97] disabled:opacity-50 disabled:pointer-events-none;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-caramel/30
+      bg-transparent px-6 py-3 text-sm font-semibold tracking-wide text-caramel-dark dark:text-wheat-light
+      dark:border-wheat/40 transition-all duration-300 hover:bg-caramel/5 dark:hover:bg-wheat/10 active:scale-[0.97];
+  }
+
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-wheat px-6 py-3
+      text-sm font-semibold tracking-wide text-cocoa-900 shadow-soft transition-all duration-300
+      hover:bg-wheat-light active:scale-[0.97] disabled:opacity-50 disabled:pointer-events-none;
+  }
+
+  .input-field {
+    @apply w-full rounded-xl border border-crust/10 bg-white/70 dark:bg-cocoa-700/50 dark:border-white/10
+      px-4 py-3 text-sm text-crust dark:text-flour placeholder:text-crust/40 dark:placeholder:text-flour/30
+      focus:outline-none focus:ring-2 focus:ring-wheat/60 focus:border-transparent transition-all duration-200;
+  }
+
+  .section-eyebrow {
+    @apply font-mono text-xs uppercase tracking-[0.25em] text-caramel-dark dark:text-wheat;
+  }
+
+  .card-surface {
+    @apply rounded-2xl border border-crust/5 dark:border-white/10 bg-white dark:bg-cocoa-700 shadow-soft;
+  }
+
+  .skeleton {
+    @apply bg-gradient-to-r from-crust/5 via-crust/10 to-crust/5 dark:from-white/5 dark:via-white/10 dark:to-white/5
+      bg-[length:200%_100%] animate-shimmer rounded-xl;
+  }
+}
