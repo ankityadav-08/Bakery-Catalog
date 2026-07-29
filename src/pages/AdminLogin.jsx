@@ -42,7 +42,7 @@ export default function AdminLogin() {
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6 }}
-        className="glass-strong w-full max-w-md rounded-3xl p-8 sm:p-10 shadow-glass"
+        className="w-full max-w-md rounded-3xl border border-white/10 bg-cocoa-900/70 p-8 sm:p-10 shadow-glass backdrop-blur-xl"
       >
         <div className="flex flex-col items-center mb-8">
           <GiWheat className="h-9 w-9 text-wheat mb-3" />
